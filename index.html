@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Carbonlyt — Global climate intelligence through consulting, data analytics, and education. Lighting the path to zero."/>
+  <title>Carbonlyt — Lighting the Path to Zero</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <style>
+    /* ── Hero ── */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 8rem 0 5rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 55% 70% at 80% 50%, rgba(27,67,50,0.5) 0%, transparent 68%);
+      pointer-events: none;
+    }
+    .hero-molecule {
+      position: absolute;
+      right: 5%;
+      top: 50%;
+      transform: translateY(-50%);
+      width: min(420px, 42vw);
+      opacity: 0.1;
+      pointer-events: none;
+    }
+    .hero-content { position: relative; max-width: 740px; }
+    .hero-content h1 { margin: 0.8rem 0 1.5rem; }
+    .hero-content p.lead {
+      font-size: 1.1rem;
+      max-width: 520px;
+      color: var(--muted);
+      margin-bottom: 0;
+    }
+
+    /* ── Services preview ── */
+    .pillar-num {
+      font-family: 'Fraunces', serif;
+      font-size: 3rem;
+      font-weight: 700;
+      color: rgba(204,255,0,0.12);
+      line-height: 1;
+      margin-bottom: 0.5rem;
+    }
+    .pillar-icon { font-size: 1.8rem; margin-bottom: 1rem; }
+    .card h3 { color: var(--white); margin-bottom: 0.6rem; }
+
+    /* ── Why strip ── */
+    .why-strip { display: grid; grid-template-columns: repeat(2,1fr); gap: 1px; background: rgba(204,255,0,0.07); }
+    .why-item { background: var(--charcoal); padding: 2.5rem; }
+    .why-item h3 { color: var(--white); margin-bottom: 0.5rem; font-size: 1.1rem; }
+    .why-dot { width: 8px; height: 8px; background: var(--lime); border-radius: 50%; margin-bottom: 1rem; }
+
+    /* ── CTA band ── */
+    .cta-band {
+      background: var(--forest);
+      padding: 6rem 0;
+      text-align: center;
+    }
+    .cta-band h2 { color: var(--white); margin-bottom: 1rem; }
+    .cta-band p { max-width: 540px; margin: 0 auto 2.5rem; }
+    .cta-band .btn-row { justify-content: center; }
+
+    @media (max-width: 768px) {
+      .hero-molecule { display: none; }
+      .why-strip { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<div id="nav-placeholder"></div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <svg class="hero-molecule" viewBox="0 0 420 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="210" cy="210" r="70" stroke="#CCFF00" stroke-width="1.5"/>
+    <circle cx="210" cy="90"  r="32" stroke="#CCFF00" stroke-width="1"/>
+    <circle cx="330" cy="160" r="32" stroke="#CCFF00" stroke-width="1"/>
+    <circle cx="330" cy="260" r="32" stroke="#CCFF00" stroke-width="1"/>
+    <circle cx="210" cy="330" r="32" stroke="#CCFF00" stroke-width="1"/>
+    <circle cx="90"  cy="260" r="32" stroke="#CCFF00" stroke-width="1"/>
+    <circle cx="90"  cy="160" r="32" stroke="#CCFF00" stroke-width="1"/>
+    <line x1="210" y1="140" x2="210" y2="122" stroke="#CCFF00" stroke-width="1" opacity="0.4"/>
+    <line x1="268" y1="175" x2="302" y2="172" stroke="#CCFF00" stroke-width="1" opacity="0.4"/>
+    <line x1="268" y1="245" x2="302" y2="248" stroke="#CCFF00" stroke-width="1" opacity="0.4"/>
+    <line x1="210" y1="280" x2="210" y2="298" stroke="#CCFF00" stroke-width="1" opacity="0.4"/>
+    <line x1="152" y1="245" x2="118" y2="248" stroke="#CCFF00" stroke-width="1" opacity="0.4"/>
+    <line x1="152" y1="175" x2="118" y2="172" stroke="#CCFF00" stroke-width="1" opacity="0.4"/>
+    <circle cx="210" cy="210" r="10" fill="#CCFF00" opacity="0.5"/>
+  </svg>
+  <div class="container">
+    <div class="hero-content">
+      <span class="eyebrow">Global Climate Intelligence</span>
+      <h1>Lighting the<br/><em>path to zero.</em></h1>
+      <p class="lead">Carbonlyt turns carbon complexity into clear, actionable strategy — for businesses, investors, and governments ready to lead the net zero transition.</p>
+      <div class="btn-row">
+        <a href="pages/contact.html" class="btn-primary">Start Your Audit</a>
+        <a href="pages/services.html" class="btn-ghost">Explore Services →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STAT STRIP -->
+<div class="stat-strip">
+  <div class="stat-item fade-in">
+    <div class="stat-num">37B+</div>
+    <div class="stat-label">Tonnes CO₂ emitted annually</div>
+  </div>
+  <div class="stat-item fade-in">
+    <div class="stat-num">$250B</div>
+    <div class="stat-label">Carbon market value by 2030</div>
+  </div>
+  <div class="stat-item fade-in">
+    <div class="stat-num">1.5°C</div>
+    <div class="stat-label">Critical warming threshold</div>
+  </div>
+  <div class="stat-item fade-in">
+    <div class="stat-num">2050</div>
+    <div class="stat-label">Global net zero deadline</div>
+  </div>
+</div>
+
+<!-- SERVICES PREVIEW -->
+<section class="section">
+  <div class="container">
+    <span class="eyebrow">What We Do</span>
+    <h2>Three pillars.<br/>One mission.</h2>
+    <div class="divider"></div>
+    <div class="grid-3" style="margin-top:3rem;">
+      <div class="card fade-in">
+        <div class="pillar-num">01</div>
+        <div class="pillar-icon">🔬</div>
+        <h3>Consult</h3>
+        <p>Strategic carbon advisory — footprint audits, ESG strategy, and net zero roadmaps tailored to your business.</p>
+        <a href="pages/services.html#consult" style="color:var(--lime);font-size:0.85rem;font-weight:600;display:inline-block;margin-top:1.2rem;letter-spacing:0.04em;">Learn more →</a>
+      </div>
+      <div class="card fade-in">
+        <div class="pillar-num">02</div>
+        <div class="pillar-icon">📊</div>
+        <h3>Analyse</h3>
+        <p>Data-driven emissions intelligence — carbon dashboards, ESG analytics, and climate risk assessments.</p>
+        <a href="pages/services.html#analyse" style="color:var(--lime);font-size:0.85rem;font-weight:600;display:inline-block;margin-top:1.2rem;letter-spacing:0.04em;">Learn more →</a>
+      </div>
+      <div class="card fade-in">
+        <div class="pillar-num">03</div>
+        <div class="pillar-icon">📚</div>
+        <h3>Educate</h3>
+        <p>Climate literacy that builds internal capacity — workshops, courses, and thought leadership content.</p>
+        <a href="pages/services.html#educate" style="color:var(--lime);font-size:0.85rem;font-weight:600;display:inline-block;margin-top:1.2rem;letter-spacing:0.04em;">Learn more →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CARBONLYT -->
+<section class="section section-light">
+  <div class="container">
+    <span class="eyebrow" style="color:var(--forest);">Why Carbonlyt</span>
+    <h2>What sets us apart.</h2>
+    <div class="divider"></div>
+    <div class="why-strip" style="margin-top:3rem;">
+      <div class="why-item fade-in">
+        <div class="why-dot"></div>
+        <h3>Globally minded</h3>
+        <p>Built for international clients with an Africa-rooted perspective — a lens most global firms lack.</p>
+      </div>
+      <div class="why-item fade-in">
+        <div class="why-dot"></div>
+        <h3>Data-first</h3>
+        <p>Every recommendation is backed by carbon data, not just narratives or trend-chasing.</p>
+      </div>
+      <div class="why-item fade-in">
+        <div class="why-dot"></div>
+        <h3>Three-in-one offer</h3>
+        <p>Consulting, analytics, and education under one brand — no need for multiple vendors.</p>
+      </div>
+      <div class="why-item fade-in">
+        <div class="why-dot"></div>
+        <h3>Mission-driven</h3>
+        <p>We exist to accelerate the net zero transition — not just to bill consulting hours.</p>
+      </div>
+    </div>
+    <div style="margin-top:3rem;">
+      <a href="pages/about.html" class="btn-primary" style="background:var(--forest);color:var(--white);">Our Story →</a>
+    </div>
+  </div>
+</section>
+
+<!-- INSIGHTS PREVIEW -->
+<section class="section">
+  <div class="container">
+    <span class="eyebrow">Latest Insights</span>
+    <h2>The voice of<br/><em>carbon clarity.</em></h2>
+    <div class="divider"></div>
+    <div class="grid-3" style="margin-top:3rem;">
+      <a href="pages/insights.html" class="card fade-in" style="display:block;">
+        <span class="tag">Foundational</span>
+        <h3 style="color:var(--white);margin-bottom:0.7rem;font-size:1.1rem;">Carbon vs. Climate Change: Why the Difference Matters for Business</h3>
+        <p style="font-size:0.85rem;">Most companies say they care about climate change. Few understand the carbon mechanics behind it.</p>
+        <span style="color:var(--lime);font-size:0.8rem;font-weight:600;display:inline-block;margin-top:1rem;">Read more →</span>
+      </a>
+      <a href="pages/insights.html" class="card fade-in" style="display:block;">
+        <span class="tag">Africa</span>
+        <h3 style="color:var(--white);margin-bottom:0.7rem;font-size:1.1rem;">The $50 Billion Carbon Market Africa Is Missing Out On</h3>
+        <p style="font-size:0.85rem;">African nations generate some of the world's most valuable carbon credits — yet capture less than 2%.</p>
+        <span style="color:var(--lime);font-size:0.8rem;font-weight:600;display:inline-block;margin-top:1rem;">Read more →</span>
+      </a>
+      <a href="pages/insights.html" class="card fade-in" style="display:block;">
+        <span class="tag">Nigeria</span>
+        <h3 style="color:var(--white);margin-bottom:0.7rem;font-size:1.1rem;">Nigeria's Oil Sector and the Net Zero Paradox</h3>
+        <p style="font-size:0.85rem;">How can an oil-dependent economy decarbonise without derailing development?</p>
+        <span style="color:var(--lime);font-size:0.8rem;font-weight:600;display:inline-block;margin-top:1rem;">Read more →</span>
+      </a>
+    </div>
+    <div style="margin-top:2.5rem;">
+      <a href="pages/insights.html" class="btn-ghost">View All Insights →</a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<div class="cta-band">
+  <div class="container">
+    <span class="eyebrow" style="color:rgba(204,255,0,0.6);">Get Started</span>
+    <h2>Ready to light the<br/><em>path to zero?</em></h2>
+    <p>Start with a carbon audit and discover where your biggest opportunities lie.</p>
+    <div class="btn-row">
+      <a href="pages/contact.html" class="btn-primary">Start Your Audit</a>
+      <a href="pages/services.html" class="btn-ghost">Explore Services</a>
+    </div>
+  </div>
+</div>
+
+<div id="footer-placeholder"></div>
+
+<script src="js/layout.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
