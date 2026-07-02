@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Carbonlyt Services — Consulting, Analytics, and Education for the net zero transition."/>
+  <title>Services — Carbonlyt</title>
+  <link rel="stylesheet" href="../css/style.css"/>
+  <style>
+    .service-block { padding: 6rem 0; border-bottom: 1px solid rgba(204,255,0,0.07); }
+    .service-block:last-child { border-bottom: none; }
+    .service-split { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: start; }
+    .service-split.reverse { direction: rtl; }
+    .service-split.reverse > * { direction: ltr; }
+    .service-number { font-family:'Fraunces',serif; font-size:6rem; font-weight:700; color:rgba(204,255,0,0.06); line-height:1; margin-bottom:-1rem; }
+    .service-list { list-style:none; margin-top:2rem; }
+    .service-list li { padding: 0.75rem 0; border-top: 1px solid rgba(255,255,255,0.06); display:flex; gap:0.75rem; align-items:flex-start; font-size:0.95rem; }
+    .service-list li::before { content:"→"; color:var(--lime); font-size:0.75rem; margin-top:3px; flex-shrink:0; }
+    .service-card-grid { display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
+    .s-card { background:var(--card-dark); padding:1.5rem; border-radius:var(--radius); }
+    .s-card h4 { color:var(--white); font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:0.95rem; margin-bottom:0.4rem; }
+    .s-card p { font-size:0.85rem; margin:0; }
+    .target-strip { display:flex; flex-wrap:wrap; gap:0.75rem; margin-top:1.5rem; }
+    .target-pill { background:rgba(204,255,0,0.08); border:1px solid rgba(204,255,0,0.15); border-radius:100px; padding:0.35rem 1rem; font-size:0.8rem; font-weight:600; color:var(--lime); letter-spacing:0.04em; }
+    @media (max-width:768px) { .service-split { grid-template-columns:1fr; gap:2.5rem; } .service-split.reverse { direction:ltr; } .service-card-grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+
+<!-- HERO -->
+<div class="page-hero">
+  <div class="container">
+    <span class="eyebrow">Services</span>
+    <h1>Three pillars.<br/><em>One mission.</em></h1>
+    <p class="lead">From footprint audits to climate education — Carbonlyt gives you every tool you need to lead the net zero transition.</p>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- CONSULT -->
+  <div class="service-block" id="consult">
+    <div class="service-split fade-in">
+      <div>
+        <div class="service-number">01</div>
+        <span class="eyebrow">Consult</span>
+        <h2>Strategic carbon advisory.</h2>
+        <div class="divider"></div>
+        <p>We work directly with your leadership team to understand your carbon exposure, design your ESG strategy, and build a credible net zero roadmap — one that works for your industry, your scale, and your timeline.</p>
+        <ul class="service-list">
+          <li>Carbon footprint audits (Scope 1, 2 & 3)</li>
+          <li>ESG strategy development & framework design</li>
+          <li>Net zero roadmap and target-setting</li>
+          <li>Sustainability policy advisory</li>
+          <li>Supply chain emissions assessment</li>
+          <li>Greenwashing risk review</li>
+        </ul>
+        <div class="target-strip">
+          <span class="target-pill">Corporates</span>
+          <span class="target-pill">SMEs</span>
+          <span class="target-pill">Governments</span>
+          <span class="target-pill">NGOs</span>
+        </div>
+      </div>
+      <div>
+        <div class="service-card-grid">
+          <div class="s-card">
+            <h4>Carbon Audit</h4>
+            <p>Full emissions baseline across all three scopes, benchmarked against industry peers.</p>
+          </div>
+          <div class="s-card">
+            <h4>ESG Strategy</h4>
+            <p>A Board-ready sustainability strategy aligned to GRI, TCFD, and ISSB standards.</p>
+          </div>
+          <div class="s-card">
+            <h4>Net Zero Roadmap</h4>
+            <p>A phased, costed pathway from current emissions to your net zero target.</p>
+          </div>
+          <div class="s-card">
+            <h4>Policy Advisory</h4>
+            <p>Expert support on carbon pricing, regulation, and climate policy compliance.</p>
+          </div>
+        </div>
+        <a href="contact.html" class="btn-primary" style="margin-top:2rem;display:inline-block;">Book a Consulting Call</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ANALYSE -->
+  <div class="service-block" id="analyse">
+    <div class="service-split reverse fade-in">
+      <div>
+        <div class="service-number">02</div>
+        <span class="eyebrow">Analyse</span>
+        <h2>Data-driven emissions intelligence.</h2>
+        <div class="divider"></div>
+        <p>We build the dashboards, models, and reporting tools that turn raw emissions data into decisions. Whether you're an investor screening for climate risk or a company preparing your first ESG report, we give you the analytical backbone to act with confidence.</p>
+        <ul class="service-list">
+          <li>Carbon data dashboards and reporting tools</li>
+          <li>ESG analytics for investors and asset managers</li>
+          <li>Climate risk and scenario analysis (TCFD)</li>
+          <li>Emissions benchmarking against sector peers</li>
+          <li>Portfolio-level carbon screening</li>
+          <li>Custom data models and carbon KPIs</li>
+        </ul>
+        <div class="target-strip">
+          <span class="target-pill">Investors</span>
+          <span class="target-pill">Corporates</span>
+          <span class="target-pill">Regulators</span>
+        </div>
+      </div>
+      <div>
+        <div class="service-card-grid">
+          <div class="s-card">
+            <h4>Carbon Dashboard</h4>
+            <p>Real-time emissions monitoring with alerts, trends, and reduction tracking.</p>
+          </div>
+          <div class="s-card">
+            <h4>ESG Report</h4>
+            <p>Investor-grade ESG disclosure aligned to global reporting frameworks.</p>
+          </div>
+          <div class="s-card">
+            <h4>Climate Risk Model</h4>
+            <p>Physical and transition risk analysis under multiple climate scenarios.</p>
+          </div>
+          <div class="s-card">
+            <h4>Portfolio Screen</h4>
+            <p>Carbon intensity scoring across your investment portfolio or supply chain.</p>
+          </div>
+        </div>
+        <a href="contact.html" class="btn-primary" style="margin-top:2rem;display:inline-block;">Request an Analytics Demo</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- EDUCATE -->
+  <div class="service-block" id="educate">
+    <div class="service-split fade-in">
+      <div>
+        <div class="service-number">03</div>
+        <span class="eyebrow">Educate</span>
+        <h2>Climate literacy that drives action.</h2>
+        <div class="divider"></div>
+        <p>Sustainable transformation starts with people. We build the internal climate literacy your organisation needs — from executive briefings to company-wide workshops — so your entire team understands the stakes and can act with purpose.</p>
+        <ul class="service-list">
+          <li>Corporate climate literacy workshops</li>
+          <li>Executive and Board ESG briefings</li>
+          <li>Online courses and self-paced learning</li>
+          <li>Thought leadership content and whitepapers</li>
+          <li>Public webinars and panel contributions</li>
+          <li>Carbon science fundamentals training</li>
+        </ul>
+        <div class="target-strip">
+          <span class="target-pill">All Sectors</span>
+          <span class="target-pill">Corporates</span>
+          <span class="target-pill">NGOs</span>
+          <span class="target-pill">Governments</span>
+        </div>
+      </div>
+      <div>
+        <div class="service-card-grid">
+          <div class="s-card">
+            <h4>Workshop</h4>
+            <p>Half-day or full-day in-person or virtual climate literacy sessions for your team.</p>
+          </div>
+          <div class="s-card">
+            <h4>Online Course</h4>
+            <p>Self-paced modules covering carbon basics, ESG frameworks, and net zero strategy.</p>
+          </div>
+          <div class="s-card">
+            <h4>Board Briefing</h4>
+            <p>A concise, executive-level session on climate risk, ESG obligations, and strategic response.</p>
+          </div>
+          <div class="s-card">
+            <h4>Thought Leadership</h4>
+            <p>Ghostwritten articles, whitepapers, and reports published under your brand's authority.</p>
+          </div>
+        </div>
+        <a href="contact.html" class="btn-primary" style="margin-top:2rem;display:inline-block;">Book a Workshop</a>
+      </div>
+    </div>
+  </div>
+
+</div><!-- /container -->
+
+<!-- CTA -->
+<div style="background:var(--forest);padding:6rem 0;text-align:center;">
+  <div class="container">
+    <span class="eyebrow" style="color:rgba(204,255,0,0.6);">Get Started</span>
+    <h2 style="color:var(--white);">Not sure where to start?</h2>
+    <p style="max-width:500px;margin:1rem auto 2.5rem;">Start with a free 30-minute discovery call. We'll help you identify which Carbonlyt service fits your needs best.</p>
+    <a href="contact.html" class="btn-primary">Book a Free Discovery Call</a>
+  </div>
+</div>
+
+<div id="footer-placeholder"></div>
+<script src="../js/layout.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>
